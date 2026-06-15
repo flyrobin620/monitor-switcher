@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>MonitorSwitcher</RootNamespace>
+    <AssemblyName>MonitorSwitcher</AssemblyName>
+    <Deterministic>true</Deterministic>
+    <!-- Single instance + tray app; no console window. -->
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <!-- The diag\ folder is a separate console diagnostic with its own project. -->
+  <ItemGroup>
+    <Compile Remove="diag\**\*.cs" />
+  </ItemGroup>
+
+</Project>

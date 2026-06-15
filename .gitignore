@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+
+# build.ps1 produces this standalone exe at the repo root
+/MonitorSwitcher.exe
+*.exe
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Diagnostic scaffolding (not part of the app)
+diag/
+
+# OS noise
+Thumbs.db
+desktop.ini
